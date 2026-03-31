@@ -1,0 +1,36 @@
+1. hey brooo how r u???
+2. I am happppy today!!!
+3. LOL that was funny 😂
+4. omg I cant beleive this
+5. This is soooo coool
+6. gud mrng
+7. I will call u l8r
+8. thx a lot!!!
+9. Whattt is this???
+10. I am very tireddd
+11. gr8 job
+12. idk what to do
+13. Plz help me
+14. I am cominggg
+15. Nooooo!!!
+16. Yessss
+17. hahaha 😂😂
+18. Where r u
+19. B4 the meeting
+20. I didnt undrstand
+
+preprocessing needed: 
+1. Convert text to lowercase
+2. Remove punctuation
+3. Remove emojis
+4. Correct spelling
+5. Expand slang (e.g., idk → I don’t know)
+6. Remove stopwords
+
+
+problems:
+1. Slang → bro, lol, idk, plz, gr8, l8r, b4
+2. Emojis → 😂
+3. Typos → beleive, undrstand
+4. Repeated letters → happppy, noooo
+5. Short forms → gud mrng

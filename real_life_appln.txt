@@ -1,0 +1,39 @@
+1️.Google Search
+
+ML models rank search results using relevance scoring (learning-to-rank algorithms) trained on user click behavior and query patterns.
+
+2️.YouTube Recommendations
+
+Collaborative filtering and deep neural networks analyze watch history, engagement time, and similar users to predict what you’ll watch next.
+
+3. Instagram Feed
+
+ML models prioritize posts using engagement prediction (likes, comments, shares) and behavioral patterns.
+
+4️.Amazon Product Suggestions
+
+Recommendation systems use purchase history, browsing behavior, and item similarity models to suggest products.
+
+5️.Netflix Movie Recommendations
+
+Matrix factorization and deep learning models personalize suggestions based on viewing habits and ratings.
+
+6️.Google Maps Traffic Prediction
+
+Time-series ML models analyze historical traffic and live GPS data to predict congestion and suggest optimal routes.
+
+7️.Gmail Spam Detection
+
+Classification algorithms (like Naïve Bayes or deep neural networks) detect spam by learning patterns in email content and sender behavior.
+
+8️.Apple Face ID
+
+Computer vision models (CNNs) map facial features and compare embeddings for secure authentication.
+
+9️.Spotify Playlists
+
+ML combines audio feature extraction and collaborative filtering to create personalized playlists like Discover Weekly.
+
+10.Google Assistant Voice Recognition
+
+Speech recognition models (RNNs/Transformers) convert speech to text, and NLP models interpret user intent.

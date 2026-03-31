@@ -1,0 +1,15 @@
+                Weather
+               /      \
+           Sunny      Rainy
+           /             \
+     Temperature        Play: No
+       /     \
+     Hot     Mild
+     |        |
+   Play: No  Play: Yes
+
+The decision starts with Weather as the main condition.
+If the weather is Rainy, the decision is Do Not Play.
+If the weather is Sunny, the next condition checked is Temperature.
+If temperature is Hot, the decision is Do Not Play.
+If temperature is Mild, the decision is Play Outside.

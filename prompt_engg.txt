@@ -1,0 +1,21 @@
+Weak vs Strong Prompts:
+
+Task	            Weak Prompt	                    Strong Prompt
+Resume	            Write resume	                Write a 1-page resume for a Computer Science student with skills in Python, ML, and Web Development
+Business Idea	    Give business idea	            Suggest a low-cost tech business idea for a college student in India
+Study Plan	        Make study plan	                Create a 30-day study plan for learning Machine Learning with Python
+Project	            Give project idea	            Suggest a final year ML project using computer vision
+Email               Write an email to boss          Draft a polite email to my manager requesting a 3-day leave next week for personal reasons
+Code Debugging      Fix this code                   Review this Python snippet for syntax errors and explain why it's failing
+Creative Writing    Write a story                   Write a 2-paragraph sci-fi story about a robot discovering a human emotion, in the style of Isaac Asimov
+Explanation         Explain quantum physics         Explain quantum physics concepts simply, using an analogy suitable for a 10-year-old
+
+Conclusion
+Weak prompts → Lead to vague, generic, or off-target outputs. They lack context and constraints.
+Strong prompts → Lead to clear, detailed, and highly specific outputs. They provide structure.
+
+Good prompts improve AI performance by taking advantage of established techniques. Strong prompts typically include:
+  - Role/Persona (e.g., "Act as a senior software engineer")
+  - Context (e.g., "I am a college student in India")
+  - Constraints (e.g., "Under 30 days", "1-page", "No jargon")
+  - Format/Structure (e.g., "In a table", "Provide a bulleted list")

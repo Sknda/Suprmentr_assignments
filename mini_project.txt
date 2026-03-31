@@ -1,0 +1,23 @@
+Problem
+
+Many students struggle to predict their academic performance. This project predicts whether a student will pass or fail based on study habits and attendance.
+
+Dataset
+
+Student dataset containing:
+
+Study hours
+Attendance
+Assignment marks
+Internal marks
+Final result (Pass/Fail)
+Algorithm
+Logistic Regression or Decision Tree (Classification)
+Expected Output
+
+The system will predict whether a student is likely to Pass or Fail and help identify students who need improvement.
+
+Applications
+Helps teachers identify weak students
+Helps students improve performance
+Useful for academic performance analysis

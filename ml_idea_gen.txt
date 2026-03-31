@@ -1,0 +1,65 @@
+1️.College Domain – Student Performance Prediction
+
+Problem: Predict whether a student will pass or fail.
+
+Input → Output:
+
+Input: Attendance %, internal marks, assignment scores, study hours
+Output: Pass / Fail prediction (classification)
+
+ML Type: Supervised Learning (Classification)
+
+2️.Healthcare Domain – Disease Risk Prediction
+
+Problem: Predict risk of diabetes.
+
+Input → Output:
+
+Input: Age, BMI, blood pressure, glucose level, family history
+Output: Low / Medium / High risk (classification)
+
+ML Type: Supervised Learning
+
+3️.Shopping Domain – Product Recommendation System
+
+Problem: Suggest products to users.
+
+Input → Output:
+
+Input: Purchase history, browsing behavior, ratings
+Output: Recommended product list
+
+ML Type: Recommendation System (Collaborative Filtering / Deep Learning)
+
+4️.College Domain – Attendance Prediction
+
+Problem: Predict student attendance trends.
+
+Input → Output:
+
+Input: Previous attendance records, timetable schedule
+Output: Predicted attendance percentage (regression)
+
+ML Type: Regression
+
+5️.Healthcare Domain – Medical Image Classification
+
+Problem: Detect disease from X-ray image.
+
+Input → Output:
+
+Input: Medical image (X-ray/CT scan)
+Output: Disease detected / Normal
+
+ML Type: Deep Learning (CNN)
+
+6️.Shopping Domain – Price Prediction
+
+Problem: Predict future product price.
+
+Input → Output:
+
+Input: Historical price data, demand trends, seasonality
+Output: Predicted price value
+
+ML Type: Regression / Time Series Forecasting

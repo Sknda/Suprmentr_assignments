@@ -1,0 +1,11 @@
+5 Word Pairs with Semantic Similarity
+
+Word 1	    Word 2	        Explanation
+Car	        Automobile	    Same meaning (synonyms)
+Big	        Large	        Similar meaning
+Teacher	    Educator	    Same profession
+Happy	    Joyful	        Same emotion
+Phone	    Mobile	        Same object
+
+Semantic similarity means words that have similar meanings or are used in similar contexts. NLP models like Word2Vec measure semantic similarity using vector distance.
+Semantic search is a search technique that aims to understand the meaning (semantics) and intent behind a user's query, rather than simply looking for exact keyword matches. It allows a search engine to find relevant results even if the query and the results don't share any of the same words.
